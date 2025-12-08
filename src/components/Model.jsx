@@ -11,6 +11,7 @@ import { View } from "@react-three/drei";
 import { yellowImg } from "../utils";
 import { models, sizes } from "../constants";
 import { animateWithGsapTimeline } from "../utils/animation";
+import { animateWithGsap } from "../utils/animation";
 
 const Model = () => {
   const [size, setSize] = useState("small");
@@ -40,16 +41,12 @@ const Model = () => {
     }
 
     if (size === "small") {
-        animateWithGsapTimeline(tl, large, largeRotation, "#view2", "#view1", { transform: "translateX(0%)", duration: 2 });
+      animateWithGsapTimeline(tl, large, largeRotation, "#view2", "#view1", { transform: "translateX(0%)", duration: 2 });
     }
   }, [size]);
 
   useGSAP(() => {
-    gsap.to("#heading", {
-      y: 0,
-      opacity: 1,
-      scrollTrigger: "#heading",
-    });
+    animateWithGsap("#heading", { y: 0, opacity: 1 });
   }, []);
 
   return (
