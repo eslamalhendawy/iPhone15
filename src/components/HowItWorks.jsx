@@ -20,7 +20,7 @@ const HowItWorks = () => {
       duration: 2,
       ease: "power2.inOut",
     });
-    animateWithGsap(".g_fadeIn", { y: 0, opacity: 1, ease: "power2.inOut", duration: 1 });
+    animateWithGsap(".g_fadeIn", { y: 0, opacity: 1, ease: "power2.inOut", duration: 1 }, {toggleActions: "restart none none none"});
   }, []);
   return (
     <section className="common-padding">
