@@ -13,7 +13,6 @@ const HowItWorks = () => {
       scrollTrigger: {
         trigger: "#chip",
         start: "20% bottom",
-        // toggleActions: "play pause reverse restart",
       },
       opacity: 0,
       scale: 2,
