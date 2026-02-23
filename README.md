@@ -69,7 +69,7 @@ iphone-15-pro/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/iphone-15-pro.git
+git clone https://github.com/eslamalhendawy/iphone-15-pro.git
 cd iphone-15-pro
 ```
 
